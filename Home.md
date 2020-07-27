@@ -2,10 +2,10 @@
 dfdf
 <table >
  <tr>
-   <td  width="40">Nombre usuario </td>
-    <td  width="40"> Cargo  </td>
-    <td  width="40"> Firma </td>
-    <td  width="150"> ¿Por qué es importante y útil la idea de proyecto?  </td>
+   <td  width="30">Nombre usuario </td>
+    <td  width="30"> Cargo  </td>
+    <td  width="30"> Firma </td>
+    <td  width="200"> ¿Por qué es importante y útil la idea de proyecto?  </td>
     <td  width="200"> ¿Cuál es su público objetivo (a quién le serviría)? </td>
   </tr>
 
