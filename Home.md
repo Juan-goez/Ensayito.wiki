@@ -5,8 +5,8 @@ dfdf
    <td  width="16">Nombre usuario </td>
     <td  width="16"> Cargo  </td>
     <td  width="16"> Firma </td>
-    <td  width="25"> ¿Por qué es importante y útil la idea de proyecto?  </td>
-    <td  width="25"> ¿Cuál es su público objetivo (a quién le serviría)? </td>
+    <td  width="150"> ¿Por qué es importante y útil la idea de proyecto?  </td>
+    <td  width="150"> ¿Cuál es su público objetivo (a quién le serviría)? </td>
   </tr>
 
   <tr>
